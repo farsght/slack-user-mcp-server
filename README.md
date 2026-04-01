@@ -107,6 +107,3 @@ The search tool supports all [Slack search modifiers](https://slack.com/help/art
 - Zod for input validation
 - stdio transport
 
-## License
-
-MIT
