@@ -154,7 +154,7 @@ Supports Slack search modifiers:
   - has:link / has:reaction / has:star — filter by attributes
   - before:YYYY-MM-DD / after:YYYY-MM-DD — date filters
   - is:thread — only threaded messages
-
+,
 Args:
   - query (string): Slack search query (supports search modifiers)
   - sort (string): Sort by "timestamp" or "score" (default: timestamp)
